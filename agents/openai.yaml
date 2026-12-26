@@ -1,0 +1,13 @@
+interface:
+  display_name: Documentos PDF Melis D’Alfeo
+  short_description: Documentos PDF e informes con identidad Melis D’Alfeo
+  default_prompt: Creá un documento PDF de Melis D’Alfeo con el estilo corporativo.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
